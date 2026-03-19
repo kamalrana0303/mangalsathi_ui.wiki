@@ -1,11 +1,13 @@
-* Dependencies
+# Dependencies
  1. SideNavModule
  2. MatButtonModule
 
-* Properties
-> showFiller
+# Properties
 
+```bash
   showFiller = model.required({alias: 'showFiller'});
+```
+
 
 <img width="892" height="180" alt="image" src="https://github.com/user-attachments/assets/3980f652-7690-4503-b0f4-bd91060a2d32" />
 
