@@ -1,4 +1,7 @@
 * MatSideNav
+* Properties
+> showFiller
+
 
 <img width="892" height="180" alt="image" src="https://github.com/user-attachments/assets/3980f652-7690-4503-b0f4-bd91060a2d32" />
 
